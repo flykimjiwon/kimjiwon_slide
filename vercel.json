@@ -23,6 +23,406 @@
   ],
   "rewrites": [
     {
+      "source": "/sbti3/assets/attachments/appendix-3-director-demo-2025-10-21.mp4",
+      "destination": "/assets/attachments/appendix-3-director-demo-2025-10-21.mp4"
+    },
+    {
+      "source": "/sbti2/assets/techaicode_reel.mp4",
+      "destination": "/assets/techaicode_reel.mp4"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicodingtool_reel.mp4",
+      "destination": "/assets/techaicode_reel.mp4"
+    },
+    {
+      "source": "/sbti2/assets/techai_terminal_demo.mp4",
+      "destination": "/assets/techai_terminal_demo.mp4"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_terminal_demo.mp4",
+      "destination": "/assets/techai_terminal_demo.mp4"
+    },
+    {
+      "source": "/sbti3/assets/attachments/appendix-1-townhall-2025-08-01.pdf",
+      "destination": "/assets/attachments/appendix-1-townhall-2025-08-01.pdf"
+    },
+    {
+      "source": "/aitrend/assets/hz_ouroboros.png",
+      "destination": "/sbti1/assets/hz_ouroboros.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/hz_ouroboros.png",
+      "destination": "/sbti1/assets/hz_ouroboros.png"
+    },
+    {
+      "source": "/sbti3/assets/attachments/appendix-5-director-presentation-2026-04-30.pdf",
+      "destination": "/assets/attachments/appendix-5-director-presentation-2026-04-30.pdf"
+    },
+    {
+      "source": "/sbti3/assets/attachments/appendix-2-director-meeting-2025-10-21.pdf",
+      "destination": "/assets/attachments/appendix-2-director-meeting-2025-10-21.pdf"
+    },
+    {
+      "source": "/sbti3/assets/attachments/appendix-4-claude-code-demo-2026-03-20.mp4",
+      "destination": "/assets/attachments/appendix-4-claude-code-demo-2026-03-20.mp4"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/comparison-contact-sheet-v2.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/comparison-contact-sheet-v2.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/comparison-contact-sheet-v1.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/comparison-contact-sheet-v1.png"
+    },
+    {
+      "source": "/aitrend/assets/cursor_desktop.png",
+      "destination": "/sbti1/assets/cursor_desktop.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/cursor_desktop.png",
+      "destination": "/sbti1/assets/cursor_desktop.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/19-harness-layers-concept-v1-with-labels.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/19-harness-layers-concept-v1-with-labels.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/19-harness-layers-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/19-harness-layers-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/19-harness-layers-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/19-harness-layers-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/loop-engineering-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/loop-engineering-concept.png"
+    },
+    {
+      "source": "/aitrend/assets/hz_gjc.png",
+      "destination": "/sbti1/assets/hz_gjc.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/hz_gjc.png",
+      "destination": "/sbti1/assets/hz_gjc.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/12-model-harness-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/12-model-harness-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-concept-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/18-harness-environment-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/18-harness-environment-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/loop-engineering-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/loop-engineering-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-concept-chroma.png"
+    },
+    {
+      "source": "/aitrend/assets/gemini_web.png",
+      "destination": "/sbti1/assets/gemini_web.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/gemini_web.png",
+      "destination": "/sbti1/assets/gemini_web.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/openweight-01-weather.png",
+      "destination": "/sbti2/assets/openweight-01-weather.png"
+    },
+    {
+      "source": "/aitrend/assets/tgc_cli.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/jopbap/assets/tgc_cli.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/sbti1/assets/tgc_cli.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/sbti2/assets/techaicode_terminal_shot.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/aict_cli.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicodingtool_terminal_shot.png",
+      "destination": "/assets/techaicode_terminal_shot.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-concept-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-concept-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/11-tool-calling-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/11-tool-calling-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/12-model-harness-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/12-model-harness-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/openweight-03-sports.png",
+      "destination": "/sbti2/assets/openweight-03-sports.png"
+    },
+    {
+      "source": "/aitrend/assets/glm_ide.png",
+      "destination": "/sbti1/assets/glm_ide.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/glm_ide.png",
+      "destination": "/sbti1/assets/glm_ide.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-ghost-chroma.png"
+    },
+    {
+      "source": "/easyaifull/assets/pixel-crew-redraw-2026-08-10/graph-04-failure-routing-state.png",
+      "destination": "/easyai/assets/pixel-crew-redraw-2026-08-10/graph-04-failure-routing-state.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/openweight-04-finance.png",
+      "destination": "/sbti2/assets/openweight-04-finance.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-concept-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/openweight-02-news.png",
+      "destination": "/sbti2/assets/openweight-02-news.png"
+    },
+    {
+      "source": "/sbti2/assets/techai_platform_map_complete.png",
+      "destination": "/assets/techai_platform_map_complete.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_platform_map_complete.png",
+      "destination": "/assets/techai_platform_map_complete.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/19-harness-layers-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/19-harness-layers-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-concept-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-concept-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-concept-chroma.png"
+    },
+    {
+      "source": "/aitrend/assets/hermes_cli.png",
+      "destination": "/sbti1/assets/hermes_cli.png"
+    },
+    {
+      "source": "/jopbap/assets/hermes_cli.png",
+      "destination": "/sbti1/assets/hermes_cli.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/hermes_cli.png",
+      "destination": "/sbti1/assets/hermes_cli.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/18-harness-environment-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/18-harness-environment-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/openweight-05-internal.png",
+      "destination": "/sbti2/assets/openweight-05-internal.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-ghost-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-ghost-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/11-tool-calling-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/11-tool-calling-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/loop-engineering-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/loop-engineering-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/12-model-harness-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/12-model-harness-concept-transparent.png"
+    },
+    {
+      "source": "/easyaifull/assets/pixel-crew-redraw-2026-08-10/graph-01-system-map.png",
+      "destination": "/easyai/assets/pixel-crew-redraw-2026-08-10/graph-01-system-map.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/19-harness-layers-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/19-harness-layers-ghost-transparent.png"
+    },
+    {
+      "source": "/sbti2/assets/techai_vscode_knowledge_capture.png",
+      "destination": "/assets/techai_vscode_knowledge_capture.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_vscode_knowledge_capture.png",
+      "destination": "/assets/techai_vscode_knowledge_capture.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/19-harness-layers-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/aitrend/assets/cli_login_ask.png",
+      "destination": "/sbti1/assets/cli_login_ask.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/cli_login_ask.png",
+      "destination": "/sbti1/assets/cli_login_ask.png"
+    },
+    {
+      "source": "/sbti2/assets/techai_website_landing.png",
+      "destination": "/assets/techai_website_landing.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/18-harness-environment-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/easyaifull/assets/pixel-crew-redraw-2026-08-10/graph-02-fanout-join.png",
+      "destination": "/easyai/assets/pixel-crew-redraw-2026-08-10/graph-02-fanout-join.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/18-harness-environment-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/18-harness-environment-pixelcrew.png"
+    },
+    {
+      "source": "/easyaifull/assets/pixel-crew-redraw-2026-08-10/graph-03-human-checkpoint.png",
+      "destination": "/easyai/assets/pixel-crew-redraw-2026-08-10/graph-03-human-checkpoint.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/19-harness-layers-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/19-harness-layers-pixelcrew.png"
+    },
+    {
+      "source": "/aitrend/assets/openclaw_cli.png",
+      "destination": "/sbti1/assets/openclaw_cli.png"
+    },
+    {
+      "source": "/jopbap/assets/openclaw_cli.png",
+      "destination": "/sbti1/assets/openclaw_cli.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/openclaw_cli.png",
+      "destination": "/sbti1/assets/openclaw_cli.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/16-single-vs-mas-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/17-orchestrator-mas-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/11-tool-calling-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/11-tool-calling-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/12-model-harness-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/12-model-harness-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/loop-engineering-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/12-model-harness-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/16-single-vs-mas-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/17-orchestrator-mas-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/aitrend/assets/kimi-logo.svg",
+      "destination": "/sbti1/assets/kimi-logo.svg"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/kimi-logo.svg",
+      "destination": "/sbti1/assets/kimi-logo.svg"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/claude_single_2.png",
+      "destination": "/sbti1/assets/claude_single_2.png"
+    },
+    {
       "source": "/jopbap",
       "destination": "/jopbap/index.html"
     },
