@@ -84,7 +84,7 @@ for v in VIDEOS:
 s = re.sub(r'<a [^>]*href="[^"]*/sbti\d"[^>]*>.*?</a>', "", s)
 s = re.sub(r'<a id="share-mode".*?</a>', "", s)
 s = re.sub(r"  document\.getElementById\('share-mode'\).*\n", "", s)
-s = re.sub(r'<p><a href="발표_원문_기준본\.txt".*?</p>', "", s)
+s = re.sub(r'<p><a [^>]*>전체 자료 갤러리.*?</p>', "", s)
 s = s.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
 
 left = sorted({m.group(0) for m in BANNED.finditer(s)})

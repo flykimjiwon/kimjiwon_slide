@@ -114,3 +114,6 @@ docs/
 /aitrend/assets/kimi-logo.svg
 /sbtifull/sbti1/assets/kimi-logo.svg
 /sbtifull/sbti1/assets/claude_single_2.png
+
+# 남의 유튜브 영상을 받아 둔 것 — 파일로 열 때만 쓰고, 웹에는 싣지 않는다(웹은 유튜브 재생기).
+/jopbap/media/local-*
