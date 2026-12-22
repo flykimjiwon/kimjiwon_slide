@@ -34,7 +34,7 @@ async function capture(browser, dir) {
   await page.evaluate(() => { document.documentElement.classList.add('bar-hidden'); window.dispatchEvent(new Event('resize')); });
   await page.evaluate(() => document.fonts && document.fonts.ready);
   await page.evaluate(() => document.querySelectorAll('video').forEach(v => v.removeAttribute('controls')));
-  await page.addStyleTag({ content: '.zoom-tag,.photo-edit{display:none!important}' });
+  await page.addStyleTag({ content: '.zoom-tag,.photo-edit,.pdf-down{display:none!important}' });
   await page.waitForTimeout(400);
   const n = await page.evaluate(() => document.querySelectorAll('.slide').length);
   const shots = [];
