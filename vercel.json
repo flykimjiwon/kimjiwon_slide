@@ -23,6 +23,514 @@
   ],
   "rewrites": [
     {
+      "source": "/aitrend/assets/chatgpt_app.png",
+      "destination": "/jopbap/assets/chatgpt_app.png"
+    },
+    {
+      "source": "/sbti1/assets/chatgpt_app.png",
+      "destination": "/jopbap/assets/chatgpt_app.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/chatgpt_app.png",
+      "destination": "/jopbap/assets/chatgpt_app.png"
+    },
+    {
+      "source": "/aitrend/assets/claude_desktop.png",
+      "destination": "/jopbap/assets/claude_desktop.png"
+    },
+    {
+      "source": "/sbti1/assets/claude_desktop.png",
+      "destination": "/jopbap/assets/claude_desktop.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/claude_desktop.png",
+      "destination": "/jopbap/assets/claude_desktop.png"
+    },
+    {
+      "source": "/aitrend/assets/claude_terminal.png",
+      "destination": "/sbti1/assets/claude_terminal.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/claude_terminal.png",
+      "destination": "/sbti1/assets/claude_terminal.png"
+    },
+    {
+      "source": "/aitrend/assets/claude_web.png",
+      "destination": "/sbti1/assets/claude_web.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/claude_web.png",
+      "destination": "/sbti1/assets/claude_web.png"
+    },
+    {
+      "source": "/aitrend/assets/cmux_multi.png",
+      "destination": "/sbti1/assets/cmux_multi.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/cmux_multi.png",
+      "destination": "/sbti1/assets/cmux_multi.png"
+    },
+    {
+      "source": "/aitrend/assets/codex_terminal.png",
+      "destination": "/jopbap/assets/codex_terminal.png"
+    },
+    {
+      "source": "/sbti1/assets/codex_terminal.png",
+      "destination": "/jopbap/assets/codex_terminal.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/codex_terminal.png",
+      "destination": "/jopbap/assets/codex_terminal.png"
+    },
+    {
+      "source": "/aitrend/assets/glm_cli.png",
+      "destination": "/sbti1/assets/glm_cli.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/glm_cli.png",
+      "destination": "/sbti1/assets/glm_cli.png"
+    },
+    {
+      "source": "/aitrend/assets/glm_webui.png",
+      "destination": "/sbti1/assets/glm_webui.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/glm_webui.png",
+      "destination": "/sbti1/assets/glm_webui.png"
+    },
+    {
+      "source": "/aitrend/assets/hz_lazycodex.png",
+      "destination": "/sbti1/assets/hz_lazycodex.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/hz_lazycodex.png",
+      "destination": "/sbti1/assets/hz_lazycodex.png"
+    },
+    {
+      "source": "/aitrend/assets/hz_superpowers.png",
+      "destination": "/sbti1/assets/hz_superpowers.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/hz_superpowers.png",
+      "destination": "/sbti1/assets/hz_superpowers.png"
+    },
+    {
+      "source": "/aitrend/assets/mcp_market.png",
+      "destination": "/sbti1/assets/mcp_market.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/mcp_market.png",
+      "destination": "/sbti1/assets/mcp_market.png"
+    },
+    {
+      "source": "/aitrend/assets/orca.png",
+      "destination": "/sbti1/assets/orca.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/orca.png",
+      "destination": "/sbti1/assets/orca.png"
+    },
+    {
+      "source": "/aitrend/assets/perplexity_web.png",
+      "destination": "/sbti1/assets/perplexity_web.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/perplexity_web.png",
+      "destination": "/sbti1/assets/perplexity_web.png"
+    },
+    {
+      "source": "/aitrend/assets/skills_market.png",
+      "destination": "/sbti1/assets/skills_market.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/skills_market.png",
+      "destination": "/sbti1/assets/skills_market.png"
+    },
+    {
+      "source": "/aitrend/assets/tgc_desktop.png",
+      "destination": "/assets/techaicode_desktop_app.png"
+    },
+    {
+      "source": "/sbti1/assets/tgc_desktop.png",
+      "destination": "/assets/techaicode_desktop_app.png"
+    },
+    {
+      "source": "/sbti2/assets/techaicode_desktop_app.png",
+      "destination": "/assets/techaicode_desktop_app.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/aict_desktop.png",
+      "destination": "/assets/techaicode_desktop_app.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicodingtool_desktop_app.png",
+      "destination": "/assets/techaicode_desktop_app.png"
+    },
+    {
+      "source": "/aitrend/assets/tgc_ide.png",
+      "destination": "/sbti1/assets/tgc_ide.png"
+    },
+    {
+      "source": "/sbti2/assets/techaicode_vscode.png",
+      "destination": "/sbti1/assets/tgc_ide.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/aict_ide.png",
+      "destination": "/sbti1/assets/tgc_ide.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicodingtool_vscode.png",
+      "destination": "/sbti1/assets/tgc_ide.png"
+    },
+    {
+      "source": "/aitrend/assets/tgc_web.png",
+      "destination": "/assets/tweb_chat.png"
+    },
+    {
+      "source": "/sbti1/assets/tgc_web.png",
+      "destination": "/assets/tweb_chat.png"
+    },
+    {
+      "source": "/sbti2/assets/tweb_chat.png",
+      "destination": "/assets/tweb_chat.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/aict_web.png",
+      "destination": "/assets/tweb_chat.png"
+    },
+    {
+      "source": "/assets/tweb_screen.png",
+      "destination": "/assets/agent_tweb.png"
+    },
+    {
+      "source": "/axslide/tweb1.png",
+      "destination": "/assets/agent_tweb.png"
+    },
+    {
+      "source": "/sbti2/assets/techai_knowledge_callout.png",
+      "destination": "/assets/techai_knowledge_callout.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_knowledge_callout.png",
+      "destination": "/assets/techai_knowledge_callout.png"
+    },
+    {
+      "source": "/sbti2/assets/techai_multiagent.png",
+      "destination": "/assets/techai_multiagent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_multiagent.png",
+      "destination": "/assets/techai_multiagent.png"
+    },
+    {
+      "source": "/axslide/techaicode.png",
+      "destination": "/assets/techaicode_terminal.png"
+    },
+    {
+      "source": "/sbti2/assets/techaicode_terminal.png",
+      "destination": "/assets/techaicode_terminal.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicodingtool_terminal.png",
+      "destination": "/assets/techaicode_terminal.png"
+    },
+    {
+      "source": "/sbti3/assets/tgc_devreq_aicr.png",
+      "destination": "/assets/tgc_devreq_aicr.png"
+    },
+    {
+      "source": "/sbti2/assets/tweb_admin.png",
+      "destination": "/assets/tweb_admin.png"
+    },
+    {
+      "source": "/sbti1/assets/aside_full.png",
+      "destination": "/jopbap/assets/aside_full.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/aside_full.png",
+      "destination": "/jopbap/assets/aside_full.png"
+    },
+    {
+      "source": "/sbti1/assets/openclaw_tg_carfilter.png",
+      "destination": "/jopbap/assets/openclaw_tg_carfilter.png"
+    },
+    {
+      "source": "/sbti1/assets/openclaw_tg_hotel.png",
+      "destination": "/jopbap/assets/openclaw_tg_hotel.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/claude_single_1.png",
+      "destination": "/sbti1/assets/claude_single_1.png"
+    },
+    {
+      "source": "/sbtifull/sbti1/assets/herdr.png",
+      "destination": "/sbti1/assets/herdr.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-auto-key/11-tool-calling-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/11-tool-calling-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/11-tool-calling-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/16-single-vs-mas-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/16-single-vs-mas-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/17-orchestrator-mas-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/17-orchestrator-mas-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/18-harness-environment-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-hard-key-concept/18-harness-environment-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/11-tool-calling-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/11-tool-calling-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/11-tool-calling-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/11-tool-calling-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/12-model-harness-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/12-model-harness-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/12-model-harness-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/12-model-harness-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/16-single-vs-mas-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/16-single-vs-mas-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/16-single-vs-mas-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/16-single-vs-mas-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/17-orchestrator-mas-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/17-orchestrator-mas-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/17-orchestrator-mas-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/17-orchestrator-mas-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/18-harness-environment-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/18-harness-environment-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/18-harness-environment-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/18-harness-environment-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/19-harness-layers-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/rejected/transparent-soft-matte/19-harness-layers-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/11-tool-calling-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/12-model-harness-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/16-single-vs-mas-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/17-orchestrator-mas-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/18-harness-environment-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/19-harness-layers-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-concept.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-concept.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-ghost.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-ghost.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-pixelcrew.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/original/loop-engineering-pixelcrew.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/transparent/12-model-harness-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/transparent/12-model-harness-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/transparent/12-model-harness-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/transparent/12-model-harness-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/transparent/18-harness-environment-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/transparent/18-harness-environment-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/transparent/19-harness-layers-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/transparent/19-harness-layers-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/thumbs/transparent/19-harness-layers-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/thumbs/transparent/19-harness-layers-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-pixelcrew-chroma.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent-sources/11-tool-calling-pixelcrew-chroma.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/11-tool-calling-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/12-model-harness-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/16-single-vs-mas-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/17-orchestrator-mas-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/18-harness-environment-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/19-harness-layers-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-concept-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-concept-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-ghost-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-ghost-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-pixelcrew-transparent.png",
+      "destination": "/sbti2/assets/illustration-options-2026-08/transparent/loop-engineering-pixelcrew-transparent.png"
+    },
+    {
+      "source": "/sbtifull/sbti2/assets/aicoding_multisession.png",
+      "destination": "/sbti2/assets/techai_multisession.png"
+    },
+    {
+      "source": "/sbtifull/sbti3/assets/java_logo_trim.png",
+      "destination": "/sbti3/assets/java_logo_trim.png"
+    },
+    {
+      "source": "/sbtifull/sbti3/assets/aict_intellij.png",
+      "destination": "/sbti3/assets/tgc_intellij.png"
+    },
+    {
       "source": "/sbti3/assets/attachments/appendix-3-director-demo-2025-10-21.mp4",
       "destination": "/assets/attachments/appendix-3-director-demo-2025-10-21.mp4"
     },
@@ -461,6 +969,18 @@
     {
       "source": "/",
       "destination": "/index.html"
+    },
+    {
+      "source": "/axslide/(.*202410.*\\.mp4)",
+      "destination": "/assets/attachments/appendix-3-director-demo-2025-10-21.mp4"
+    },
+    {
+      "source": "/axslide/(.*20260320.*\\.mp4)",
+      "destination": "/assets/attachments/appendix-4-claude-code-demo-2026-03-20.mp4"
+    },
+    {
+      "source": "/assets/([^A-Za-z0-9].*\\.pdf)",
+      "destination": "/assets/techaicode_final_slide.pdf"
     }
   ]
 }
